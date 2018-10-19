@@ -6,3 +6,7 @@ steering wheel to left a little. When the car body is parallel to the lane and t
 4. When the biggest joint of the holder of the right wiper, your eye light and the standing poll on the right yellow line of the lane are on the same line, step down the clutch and brake simultaneously and quickly, followed by pluck up the hand brake.
 5. Put down the hand brake and step up(release) the clutch little by little while holding the brake(right foot) firmly.
 6. When the car shakes violently, release the brake(right foot). The car should be moving up. If it shakes more violently and does not move, step down the clutch a little bit.
+
+VI. Turning Around Sharp Corner
+1. Drive slowly towards the corner. When the right review mirror is moving across the sharp corner of the yellow line, turn the steering wheel quickly to the right most.
+2. When the car body is parallel to the lane, turn back the steering wheel quickly to central direction.
