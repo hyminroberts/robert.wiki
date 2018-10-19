@@ -1,0 +1,4 @@
+III. Starting From Parking On Ramp.
+1. Before climbing onto the ramp(at least 5 meters away), speed down the car via stepping down the clutch and brake slightly and simultaneously, and drive slowly towards the ramp, making sure the center of the steering wheel is on the middle of the lane on the ramp. If the center of the steering wheel is on the left of the central line of the lane, turn the steering wheel to right a little. When the center of the steering wheel is moving towards right direction, turn the steering wheel back to central direction. When the center of the steering wheel is getting close to the central line of the lane, turn the 
+steering wheel to left a little. When the car body is parallel to the lane and the center of the steering wheel is on the middle of the lane on ramp, keep moving slowly forward.
+2. 
