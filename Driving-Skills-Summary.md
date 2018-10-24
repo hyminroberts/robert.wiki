@@ -5,7 +5,7 @@ I. Reverse Parking
 4. When the lower edge of the left review mirror is moving out of the first yellow starting line, turn the steering wheel to the right most, followed by paying attention to the right review mirror. When the car body is moving close to the right yellow edge of the parking lot, pay attention to the distance between the car body line and the right edge of the lot. If the distance is too small(too close to the edge), turn the steering wheel back to left half a circle. When the car moves into the lot a little, turn the steering wheel to the right most quickly again. If the distance is too large(too far away), you'll fail to park, which is caused by too short distance between the left body line and the left yellow dashed line before reversing at the starting line. If it is okay to reverse into the lot(the imagined extension of the car body line is inside the parking lot), turn your eyes to the left review mirror.
 5. When the left rear corner of the parking lot(yellow line corner) appears on the left review mirror, turn the steering wheel back quickly to central direction and keep your eyes still on the left review mirror. At this time if the left body line is too close to the left yellow line/edge of the parking lot, turn the steering wheel right direction half a circle, then turn it back to central direction, and further to left a little. If it is too far away(too wide), turn the steering wheel to left half a circle, then turn it back to central, and further to right a little bit.
 6. When the lower edge of the left review mirror overlaps with the left front corner of the parking lot(not the yellow corner), step down the clutch with your left foot and the brake with your right foot respectively and simultaneously, followed by shifting the back the gear poll to neutral(empty gear).
-!!!<Revering parking from right side finished>!!!
+======== Revering parking from right side finished ========
 7. Hold and push the gear poll to the first level. When the car shakes a little, step up(release) the brake slowly until your right foot moves wholly out of it. If the car is moving forward too fast, step down the clutch a little, making sure it moves slowly. Then pay attention to the left review mirror.
 8. When the outer/front left corner of the yellow line(not the left outer corner of the parking lot) appears on the left review mirror, turn the steering wheel quickly to left most.
 9. When the car body is parallel to the lane, turn the steering wheel back to central direction quickly, making sure the car is moving forward slowly.
@@ -17,8 +17,11 @@ I. Reverse Parking
 15. Repeat step #6 & #7.
 16. When the left outer/front corner of the yellow line of the parking lot appears on the left review mirror, turn the steering wheel quickly to the right most.
 17. When the car body is parallel to the lane, turn the steering wheel quickly to central direction and drive the car away.
-!!!!!!Reversing parking FINISHED!!!!!!
- 
+============= Reversing parking FINISHED ==================
+
+II. Parking From Left Side of The Parking Lot
+1.Drive slowly to the starting line where reversing car formally begins, making sure the right car body line is not too far away from the yellow dashed line, and not too close to it as long as the tire/wheel does not crush on it. Pay attention to the right review mirror, when the right rear tire/wheel moves across the front corner of the parking lot(not the corner of yellow line) a piece of distance(within 50 cm). 
+
 III. Starting From Parking On Ramp.
 1. Before climbing onto the ramp(at least 5 meters away), speed down the car via stepping down the clutch and brake slightly and simultaneously, and drive slowly towards the ramp, making sure the center of the steering wheel is on the middle of the lane on the ramp. If the center of the steering wheel is on the left of the central line of the lane, turn the steering wheel to right a little. When the center of the steering wheel is moving towards right direction, turn the steering wheel back to central direction. When the center of the steering wheel is getting close to the central line of the lane, turn the 
 steering wheel to left a little. When the car body is parallel to the lane and the center of the steering wheel is on the middle of the lane on ramp, keep moving slowly forward.
