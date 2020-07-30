@@ -39,7 +39,7 @@
     There are VOA news, American Stories, Health Researches, Military Reports, and so on. They are interesting and make my way back home after work meaningful. Sometimes you would also find that listening to English could help to take you into your dream soon if you can not fall asleep at night. You can have a try someday ^_^!
     I'd like to share a lovely american story tonight. After listening the radio, try to answer the questions or share what you've heard with your partner.
     @Radio clip
-    Reference site: 
+    Reference site: https://www.51voa.com/VOA_Special_English/the-gift-of-the-magi-by-o-henry-81077.html
     Questions:
 
 **The Last One: Speaking --- Our Main Goal**
