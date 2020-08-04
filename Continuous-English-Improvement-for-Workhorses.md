@@ -36,11 +36,19 @@
     Only when you have mastered the mapping of the words and their meanings, can you step forward to reading and writing, listening and speaking. While we are not talking too much about reading and writing as I mentioned in our first sharing session, I will share more on listening and speaking in my left two sharing sessions. See you guys next month for our listening practice...
 
 **Listening Practice**
-    There are VOA news, American Stories, Health Researches, Military Reports, and so on. They are interesting and make my way back home after work meaningful. Sometimes you would also find that listening to English could help to take you into your dream soon if you can not fall asleep at night. You can have a try someday ^_^!
-    I'd like to share a lovely american story tonight. After listening the radio, try to answer the questions or share what you've heard with your partner.
+    In this session, I'd like everyone to share his/her method of practicing listening at first. Then I share mine.
+    Here we go....
+    For me, I'd like to listening English songs in my spare time. During my working years in Tianfu software park, on my way back home after work, I would usually listen to some VOA news that are not too long, usually several minutes for each, and let me know what are happenning recently around the world. Besides the news on VOA, there are American Stories, Health Researches, Military Reports, and so on. They are interesting and make my way back home after work meaningful. Sometimes you would also find that listening to English could help to take you into your dream soon if you can not fall asleep at night. Now after laying on bed every night I will listen to an American story at least one time. Most of the stories are about 15 minutes, but I would usually have fallen asleep within 15 minutes. You can have a try tonight ^_^!
+    Okay now, let me share a lovely american story: "The Gift of the Magi". It is a story between two couples: Jim and his wife Della. I hope you will not fall asleep because after listening the radio, I will ask you try to answer the following questions or share what you've heard with your partner. It will take 14 minutes to listen the story. Now let's begin...
     @Radio clip
     Reference site: https://www.51voa.com/VOA_Special_English/the-gift-of-the-magi-by-o-henry-81077.html
     Questions:
+    1). How much did Della have on Christmas eve for preparing gift for her husband?
+    2). What were the most valuable assets the two couples had respectively?
+    3). What had Della done to get her enough money to buy her husband a gift, and what did she buy at last?
+    4). When Jim came back home, what was the expression on his face when he looked at Della?
+    5). What was the gift Jim had bought for his wife Della, and how did Della respond?
+    6). Would you usually give your loved ones gifts, like to your husband/wife, boyfriend/girfriend, and parents/kids? What kind of commodities you would give them?
 
 **The Last One: Speaking --- Our Main Goal**
     In theory, the more words you’ve learned or remembered, the easier you can communicate with others. That doesn’t mean only when we have cluttered mountains of words or phrases in our mind can we talk to English native speakers. In English corner, if you were there, you would find out that many little children are also trying to start a conversation with adults, even though they can only ask some simple questions or express some of their ideas in vague. What really matters there is whether you can open up your mouth and present your own thoughts and ideas with all the words and phrases you’ve learned before. Don’t be afraid of making mistakes as we are usually advised, because we all make mistakes even for native speakers, more or fewer. And try to pronounce every word as clearly as possible, which is also the point where I desperately need to improve myself as well.
